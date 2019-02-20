@@ -14,7 +14,7 @@ The purpose of this project is to have a quick development cluster to test new t
 
 ### Installation
 
-From a Host server running Ubuntu 18.04 LTS with Docker, Docker-compose, and Git already installed, follow the step-by-step instructions below:
+From a Host server running Ubuntu 18.04 with Docker, Docker-compose, and Git already installed, follow the step-by-step instructions below:
 
 Clone the build repository
 
